@@ -1,16 +1,27 @@
-# React + Vite
+# LOCATE
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Everywhere has an address.**
 
-Currently, two official plugins are available:
+A Nigerian address and delivery platform combining a portable personal digital address layer with flexible peer-to-peer and marketplace delivery.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Stack
+- React + Vite + Tailwind CSS (frontend)
+- Supabase (auth, database, storage)
+- Netlify (hosting)
 
-## React Compiler
+## User types
+- **Customers** — send packages, shop from local stores, track deliveries
+- **Riders** — accept delivery jobs (requires ID verification)
+- **Businesses** — list stores, manage orders (requires document verification)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Local development
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+Requires a `.env` file with:
+```
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
